@@ -4,8 +4,13 @@
   "version": "v1.195.0",
   "commit_sha": "4fbeca93d7072507f0c6d4529025d17a5d209551",
   "url": "https://github.com/int128/kustomize-action",
-  "policy_sha": "d636be7e43ef829af6e853da6b3c7566db9f72fe",
+  "policy_sha": "374911c4be584df24e6da57af2d990570ef0f859",
   "test_policy_sha": "843adf9e4b8f85d0c08b27b9d0b09dd094b54702",
   "test_agent_version": "2",
-  "harden_agent_version": "2"
+  "harden_agent_version": "2",
+  "dist_artifact": {
+    "gcs_uri": "gs://patch-actions-node-artifacts/dist-artifacts/int128/kustomize-action/v1.195.0/sha256-99ed01a654664695e23d18fdfda5f76b8095bd7b217af85a3de3fa1b5d1366d4.tar.gz",
+    "sha256": "99ed01a654664695e23d18fdfda5f76b8095bd7b217af85a3de3fa1b5d1366d4",
+    "size_bytes": 620752
+  }
 }
