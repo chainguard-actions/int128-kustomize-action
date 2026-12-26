@@ -21,6 +21,7 @@ Hardened by [Chainguard](https://www.chainguard.dev) from the upstream action at
 | v1.196.0 | [`v1.196.0`](https://github.com/chainguard-actions/int128-kustomize-action/tree/v1.196.0) | [`19a766f`](https://github.com/int128/kustomize-action/commit/19a766fc2f43be39d1436d59555033be8aca07db) | [`HARDENING.md`](https://github.com/chainguard-actions/int128-kustomize-action/blob/v1.196.0/HARDENING.md) |
 | v1.197.0 | [`v1.197.0`](https://github.com/chainguard-actions/int128-kustomize-action/tree/v1.197.0) | [`0761998`](https://github.com/int128/kustomize-action/commit/07619988ceb21beb5a03d6cb1cacf414a51e8594) | [`HARDENING.md`](https://github.com/chainguard-actions/int128-kustomize-action/blob/v1.197.0/HARDENING.md) |
 | v1.198.0 | [`v1.198.0`](https://github.com/chainguard-actions/int128-kustomize-action/tree/v1.198.0) | [`4a9cdda`](https://github.com/int128/kustomize-action/commit/4a9cdda0e7226703ee849b2494516ea0fc58d0c7) | [`HARDENING.md`](https://github.com/chainguard-actions/int128-kustomize-action/blob/v1.198.0/HARDENING.md) |
+| v1.199.0 | [`v1.199.0`](https://github.com/chainguard-actions/int128-kustomize-action/tree/v1.199.0) | [`35ad15e`](https://github.com/int128/kustomize-action/commit/35ad15e76e3526813f382df10f187eedb6d0083f) | [`HARDENING.md`](https://github.com/chainguard-actions/int128-kustomize-action/blob/v1.199.0/HARDENING.md) |
 
 ## Privacy
 
